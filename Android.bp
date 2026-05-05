@@ -12,5 +12,5 @@ license {
 java_library_host {
     name: "failsafe",
     srcs: ["core/src/main/java/**/*.java"],
-    visibility: ["//external/selenium-java:__subpackages__"],
+    visibility: ["//external/selenium:__subpackages__"],
 }
